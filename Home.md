@@ -21,7 +21,7 @@ Specify input data file and output directory, select options, click `OK` to run,
 The results will be saved to the specified output directory.
 
 ### CLI
-
+```
 usage: cross [options]
   --effect  <>              allele effect file
   --map  <>                 linkage map file
@@ -31,7 +31,7 @@ usage: cross [options]
   --size  <2000>            sample size
   --type  <2>               cross type 2/3/4
   --vcf  <>                 VCF genotype file
-
+```
 ### Note
 
 If the genetic linkage map is specified and valid, linkage model will be used, otherwise the independant assortment model will be used.

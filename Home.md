@@ -4,7 +4,7 @@ Welcome to the cross wiki!
 
 Require `C++11` and `Qt4`
 
-Download the source code, and run the `./build.sh <lnx64|win64|win32>`. Please see the script file for details.
+Download the source code, and run the `./build.sh <lnx64|win64|win32>`. See the script file for details.
 
 # Usage
 
@@ -13,6 +13,30 @@ There are two executable programs, i.e. `cross-gui` and `cross`.
 `cross-gui` is the graphical user interface (GUI).
 
 `cross` is the command-line interface (CLI).
+
+### GUI
+
+Specify input data file and output directory, select options, click `OK` to run, clock `Cancel` to stop.
+
+The results will be saved to the specified output directory.
+
+### CLI
+
+usage: cross [options]
+  --effect  <>              allele effect file
+  --map  <>                 linkage map file
+  --out  <cross.out>        output file
+  --pct  <1,25,50,75,100>   sample percentiles
+  --pheno  <>               phenotype file
+  --size  <2000>            sample size
+  --type  <2>               cross type 2/3/4
+  --vcf  <>                 VCF genotype file
+
+### Note
+
+If the genetic linkage map is specified and valid, linkage model will be used, otherwise the independant assortment model will be used.
+
+If the phenotype data is specified and valid, the prediction will be adjusted for genetic backgound effect.
 
 # File format
 
@@ -56,10 +80,4 @@ Each row has three column, marker name, chromosome ID, genetic distance (in cM).
 | N2    | 17.8    | 17.6    |
 | N3    | 16.2    | 16.5    |
 | N4    | 14.7    | 14.1    |
-
-# Graphical user interface
-
-
-
-# Command-line interface
 

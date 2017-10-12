@@ -1,12 +1,14 @@
-Welcome to the cross wiki!
+# Cross
 
-# Install
+QTL-allele-based GS (Genomic Selection) for optimal cross
+
+## Install
 
 Require `C++11` and `Qt4`
 
 Download the source code, and run the `./build.sh <lnx64|win64|win32>`. See the script file for details.
 
-# Usage
+## Usage
 
 There are two executable programs, i.e. `cross-gui` and `cross`.
 
@@ -38,7 +40,7 @@ If the genetic linkage map is specified and valid, linkage model will be used, o
 
 If the phenotype data is specified and valid, the prediction will be adjusted for genetic backgound effect.
 
-# File format
+## File format
 
 ### Genotype data [required]
 

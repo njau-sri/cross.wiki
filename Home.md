@@ -2,6 +2,8 @@
 
 QTL-allele-based GS (Genomic Selection) for optimal cross
 
+He J, Meng S, Zhao T, Xing G, Yang S, Li Y, Guan R, Lu J, Wang Y, Xing Q, Yang B, Gai J (2017) An innovative procedure of genome-wide association analysis fits studies on germplasm population and plant breeding. Theor Appl Genet. doi: [10.1007/s00122-017-2962-9](dor.org/10.1007/s00122-017-2962-9)
+
 ## Install
 
 Require `C++11` and `Qt4`

@@ -2,8 +2,60 @@ Welcome to the cross wiki!
 
 # Install
 
-Require C++11 and Qt4
-Download the source code, and run the `build.sh` script.
+Require `C++11` and `Qt4`
+
+Download the source code, and run the `./build.sh <lnx64|win64|win32>`. Please see the script file for details.
+
+# Usage
+
+There are two executable programs, i.e. `cross-gui` and `cross`.
+
+`cross-gui` is the graphical user interface (GUI).
+
+`cross` is the command-line interface (CLI).
+
+# File format
+
+### Genotype data [required]
+
+The genotype data must be a [VCF file](https://vcftools.github.io/specs.html).
+
+### QTL-allele effect [required]
+
+Starts each phenotype by `>TraitName`.
+
+Each row has three columns, QTL-name, QTL-allele, allele effect.
+
+|          |   |   |
+|----------|---|---|
+| >Trait-1 |   |   |
+| Q1       | A | 1 |
+| Q1       | C | 2 |
+| Q2       | G | 3 |
+| Q2       | T | 4 |
+| >Trait-2 |   |   |
+| Q2       | G | 1 |
+| Q2       | T | 2 |
+
+### Genetic linkage map
+
+Each row has three column, marker name, chromosome ID, genetic distance (in cM).
+
+|     |   |   |
+|-----|---|---|
+| Mk1 | 1 | 0 |
+| Mk2 | 1 | 5 |
+| Mk3 | 2 | 10 |
+| Mk4 | 2 | 20 |
+
+### Phenotype data
+
+| Indiv | Trait-1 | Trait-2 |
+|-------|---------|---------|
+| N1    | 28.8    | 25.9    |
+| N2    | 17.8    | 17.6    |
+| N3    | 16.2    | 16.5    |
+| N4    | 14.7    | 14.1    |
 
 # Graphical user interface
 

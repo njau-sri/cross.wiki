@@ -20,7 +20,7 @@ There are two executable programs, i.e. `cross-gui` and `cross`.
 
 ### GUI
 
-Specify input data file and output directory, select options, click `OK` to run, clock `Cancel` to stop.
+Specify input data file and output directory, select options, click `OK` to compute, click `Cancel` to stop computation.
 
 The results will be saved to the specified output directory.
 

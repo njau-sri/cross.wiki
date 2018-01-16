@@ -67,7 +67,7 @@ Each row has three columns, QTL-name, QTL-allele, allele effect.
 
 ### Genetic linkage map
 
-Each row has three column, marker name, chromosome ID, genetic distance (in cM).
+Each row has three column, marker name, linkage group, genetic distance (in cM).
 
 |     |   |   |
 |-----|---|---|
